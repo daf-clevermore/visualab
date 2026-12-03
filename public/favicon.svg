@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="vlBgGrad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091326" />
+      <stop offset="55%" stop-color="#102549" />
+      <stop offset="100%" stop-color="#173b73" />
+    </linearGradient>
+    <linearGradient id="vlStrokeLeft" x1="12" y1="28" x2="23" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="vlStrokeMid" x1="23" y1="48" x2="34" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+    <linearGradient id="vlStrokeRight" x1="42" y1="12" x2="52" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="45%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+
+  <!-- Wadah dark bluish tech -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#vlBgGrad)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" />
+
+  <!-- Garis grid tech super halus -->
+  <path d="M12 48H52" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" stroke-linecap="round" />
+
+  <!-- Huruf V: garis kiri (pendek: y=29) turun ke titik bawah (y=47) -->
+  <path d="M12.5 29L22.5 47" stroke="url(#vlStrokeLeft)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Huruf V: garis kanan (sedang: naik lebih tinggi ke y=20) -->
+  <path d="M22.5 47L33 20.5" stroke="url(#vlStrokeMid)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Huruf L: garis vertikal (paling tinggi: y=12.5) turun ke y=47 lalu kaki kanan -->
+  <path d="M41.5 13V47H52" stroke="url(#vlStrokeRight)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Titik aksen tech di puncak bar tertinggi -->
+  <circle cx="41.5" cy="13" r="2.2" fill="#e0f2fe" />
+</svg>
