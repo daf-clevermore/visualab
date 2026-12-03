@@ -5,90 +5,55 @@
 <h1 align="center">VisuaLab</h1>
 
 <p align="center">
-  <strong>Platform Web Interaktif Visualisasi Algoritma &amp; Logika Dasar Bahasa C untuk Praktikum Semester 1</strong>
+  <strong>Media Belajar Interaktif untuk Memahami Logika &amp; Algoritma Dasar Bahasa C</strong>
 </p>
 
 ---
 
-**VisuaLab** dirancang khusus untuk membantu mentor/asisten praktikum menjelaskan konsep pemrograman dasar kepada mahasiswa baru melalui analogi dunia nyata, animasi perpindahan spasial yang mulus, kode **Bahasa C** baris demi baris, serta narasi berbahasa Indonesia sehari-hari.
+**VisuaLab** adalah platform belajar visual yang membantu mentor, asisten praktikum, dan mahasiswa baru memahami cara kerja program **Bahasa C** langkah demi langkah. Setiap materi dijelaskan lewat analogi dunia nyata, animasi perpindahan data yang halus, serta narasi bahasa Indonesia yang santai dan mudah dicerna di ruang kelas.
 
 ## Fitur Utama
 
-- **6 Modul Praktikum Bahasa C** dengan highlight baris aktif (`activeLine`) yang sinkron di setiap langkah.
-- **Animasi Spasial Mulus (`framer-motion`)** — elemen balok, loker memori, kartu pencarian, dan tumpukan fungsi benar-benar meluncur dan bertukar posisi secara mulus baik saat **Maju** maupun **Mundur**.
-- **Pre-Computed Execution Trace** — seluruh langkah eksekusi direkam di awal sehingga tombol *Step Forward*, *Step Backward*, dan *Slider Timeline* berjalan responsif tanpa *bug*.
-- **Mode Pengajar (Edit Kode C)** — pengajar dapat mengedit kode Bahasa C langsung di papan kode (menambah catatan atau mengubah nilai variabel/array/operator perbandingan) dan menyinkronkannya langsung ke animasi visual.
-- **Sorting Ascending & Descending + Ukuran Dinamis (`n`)** — mendukung **Bubble Sort**, **Selection Sort**, dan **Insertion Sort** untuk urutan `Asc ↑` maupun `Desc ↓`, dengan kontrol jumlah elemen `n = 4..12` yang terintegrasi penuh ke tombol `Acak`, `Terbalik`, dan `Hampir Urut`.
-- **Efek Audio Edukatif (Web Audio API)** — suara lembut yang mengikuti tinggi balok/status kondisi untuk menghidupkan suasana kelas (dapat dibisukan kapan saja).
-- **Dark Mode & Tata Letak Proyektor Tanpa Scroll** — tampilan 3 panel (*Papan Kode*, *Panggung Visual*, *Kotak Memori*) yang muat dalam satu layar desktop (`100vh`) dengan tema terang dan gelap.
+- **6 Modul Dasar Bahasa C** yang mengikuti alur praktikum semester 1, lengkap dengan penanda baris kode yang sedang dijalankan.
+- **Kontrol Langkah Fleksibel** — mentor bisa memutar otomatis, menjeda, **maju** atau **mundur satu langkah** kapan saja, mengatur kecepatan, hingga menggeser garis waktu ke langkah tertentu.
+- **Mode Pengajar (Edit Kode Langsung)** — pengajar bebas menambahkan catatan di papan kode atau mengubah angka/data langsung di dalam kode Bahasa C agar animasi langsung ikut menyesuaikan.
+- **Kotak Memori & Statistik Langsung** — memperlihatkan isi variabel yang berubah di setiap langkah beserta jumlah perbandingan, pertukaran, atau putaran yang terjadi.
+- **Sorting Lengkap & Ukuran Data Fleksibel** — mendukung **Bubble Sort**, **Selection Sort**, dan **Insertion Sort** untuk urutan menaik (**Asc**) maupun menurun (**Desc**), lengkap dengan pengaturan jumlah data (`4` sampai `12`) dan tombol acak instan.
+- **Efek Suara Interaktif** — bunyi halus yang mengikuti proses animasi agar suasana kelas lebih hidup (bisa dibisukan kapan saja).
+- **Mode Terang & Gelap (Dark Mode)** — nyaman ditampilkan di proyektor kelas baik saat ruangan terang maupun gelap, dengan tampilan satu layar penuh tanpa perlu menggulir halaman.
 
-## Daftar Modul Pembelajaran
+## Materi yang Tersedia (Semester 1)
 
-| No | Modul | Analogi Visual | Fitur Interaktif |
+| No | Modul | Analogi Belajar | Yang Bisa Dicoba |
 | :-: | :--- | :--- | :--- |
-| 1 | **Conditional** (`if - else if - else`) | Gerbang Pemeriksaan & Percabangan Jalur | Input nilai bebas (`0–100`) & preset predikat A/B/C |
-| 2 | **Looping** (`for`, `while`, `do-while`) | Lintasan Lari Berputar & Gerbang Tiket | Pilih jenis loop & batas `N` (`0–5`, termasuk `N = 0` untuk demo `do-while`) |
-| 3 | **Array** | Deretan Loker Memori Bernomor (`0..n-1`) | Mode **Baca**, **Ubah**, dan **Sisipkan** (animasi geser elemen ke kanan) |
-| 4 | **Sorting** | Mengurutkan Tinggi Balok | **Bubble**, **Selection**, & **Insertion Sort**, mode **Asc/Desc**, ukuran `n = 4..12`, preset `Acak` / `Terbalik` / `Hampir Urut` |
-| 5 | **Searching** | Tebak Angka di Deretan Kartu | **Linear** vs **Binary Search** dengan penunjuk `KIRI (Low)`, `MID`, `KANAN (High)`, ukuran `n = 4..12`, tombol cepat `Ada` / `Tidak Ada` |
-| 6 | **Function** | Tumpukan Kartu Tugas (*Call Stack*) | Animasi *push/pop* fungsi, ruang variabel lokal terpisah, dan lencana nilai `return` |
+| 1 | **Conditional** (`if - else if - else`) | Gerbang Pemeriksaan Jalur | Ubah angka nilai (`0–100`) untuk melihat jalur predikat A, B, atau C |
+| 2 | **Looping** (`for`, `while`, `do-while`) | Lintasan Lari Berputar & Gerbang Tiket | Bandingkan `for`, `while`, dan `do-while` (termasuk batas `N = 0`) |
+| 3 | **Array** | Deretan Loker Bernomor Mulai dari `0` | Baca data, ubah isi loker, dan sisipkan data di tengah sambil melihat loker lain bergeser |
+| 4 | **Sorting** | Mengurutkan Tinggi Balok | Pilih Bubble, Selection, atau Insertion Sort; mode Asc/Desc; atur jumlah balok & acak data |
+| 5 | **Searching** | Tebak Angka di Deretan Kartu | Bandingkan pencarian satu-satu (Linear) dengan belah dua (Binary Search) |
+| 6 | **Function** | Tumpukan Kartu Tugas | Lihat cara fungsi baru menumpuk di atas `main()`, ruang variabel lokalnya, dan pengiriman nilai `return` |
 
-## Pintasan Keyboard Mentor
-
-Saat tidak sedang mengetik di kolom input atau editor kode:
+## Pintasan Keyboard untuk Mentor
 
 | Tombol | Fungsi |
 | :---: | :--- |
-| `Spasi` | Play / Pause animasi otomatis |
-| `→` | Maju 1 langkah (*Step Forward*) |
-| `←` | Mundur 1 langkah (*Step Backward*) |
-| `R` | Reset ke langkah awal |
-| `M` | Aktifkan / bisukan efek audio |
+| `Spasi` | Mulai / Jeda animasi |
+| `→` | Maju 1 langkah |
+| `←` | Mundur 1 langkah |
+| `R` | Ulang dari awal |
+| `M` | Hidupkan / Matikan suara |
 
-## Tech Stack
+## Rencana Pengembangan (To-Do Modul Semester 2–3)
 
-- **React 18** + **Vite** (JavaScript murni / `.jsx`)
-- **Tailwind CSS v4** (termasuk dukungan Dark Mode)
-- **Framer Motion** (transisi `layout` & `AnimatePresence`)
-- **Lucide React** (ikon antarmuka)
-- **Web Audio API** (sintesis efek suara bawaan browser tanpa aset eksternal)
+### Semester 2 — Algoritma Lanjutan & Memori
+- [ ] **Pointer & Alamat Memori** — visualisasi alamat memori, panah penunjuk (`*` dan `&`), serta *pass by value* vs *pass by reference*
+- [ ] **Rekursi (*Recursion*)** — tumpukan pemanggilan diri sendiri pada Faktorial dan Fibonacci
+- [ ] **Struct & Array of Struct** — analogi kartu identitas / data mahasiswa tersusun rapi
+- [ ] **Sorting Lanjutan** — visualisasi *Divide & Conquer* pada **Merge Sort** dan **Quick Sort**
 
-## Struktur Folder
-
-```text
-visualab/
-├── public/
-│   └── favicon.svg               # Ikon vektor V+L VisuaLab
-├── src/
-│   ├── components/
-│   │   ├── layout/               # Navbar, VisuaLabLogo, Workspace, PlaybackBar
-│   │   ├── panels/               # CodePanel (Bahasa C + Mode Pengajar), InspectorPanel, ExplanationBanner
-│   │   └── visualizers/          # ConditionalViz, LoopingViz, ArrayViz, SortingViz, SearchingViz, FunctionStackViz
-│   ├── engine/                   # Generator rekaman langkah (trace) murni untuk 6 modul
-│   ├── hooks/
-│   │   └── useTracePlayer.js     # Hook pengatur playback, step maju/mundur, dan kecepatan
-│   ├── utils/                    # colorLegend, soundEngine, teacherCodeParser
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
-```
-
-## Cara Menjalankan Secara Lokal
-
-Pastikan **Node.js** (disarankan versi 18+) sudah terpasang.
-
-```bash
-# 1. Install dependensi
-npm install
-
-# 2. Jalankan server pengembangan
-npm run dev
-
-# 3. Build untuk produksi
-npm run build
-```
-
-Buka URL lokal yang ditampilkan Vite di terminal (umumnya `http://localhost:5173`).
+### Semester 3 — Struktur Data
+- [ ] **Linked List** (*Singly* & *Doubly*) — analogi gerbong kereta yang saling terhubung lewat penunjuk `next`/`prev`
+- [ ] **Stack & Queue** — perbandingan *LIFO* (tumpukan piring) dan *FIFO* (antrean kasir) lengkap dengan `push`, `pop`, `enqueue`, dan `dequeue`
+- [ ] **Binary Search Tree (BST)** — penyisipan, pencarian, serta penelusuran *Preorder*, *Inorder*, dan *Postorder*
+- [ ] **Graph Traversal (BFS & DFS)** — analogi peta kota untuk melihat penjelajahan melebar dan mendalam
+- [ ] **Hash Table** — analogi lemari arsip cepat beserta penanganan tabrakan data (*collision*)
