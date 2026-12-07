@@ -50,7 +50,7 @@ export default function SearchingViz({ visualState }) {
         )}
       </div>
 
-      {/* Deretan Kartu — Fleksibel untuk 4 s/d 12 kartu tanpa scroll */}
+      {/* Deretan Data — Fleksibel untuk 4 s/d 12 data tanpa scroll */}
       <div
         className={`flex w-full max-w-[660px] flex-wrap items-start justify-center ${
           isDense ? 'gap-1.5' : 'gap-2.5'

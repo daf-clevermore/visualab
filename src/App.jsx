@@ -314,7 +314,7 @@ export default function App() {
         };
       case 'searching':
         return {
-          title: 'Tebak Angka di Deretan Kartu (Searching)',
+          title: 'Pencarian pada Deretan Data (Searching)',
           subtitle: 'Bandingkan cek satu-satu (Linear) dengan belah dua (Binary).',
           legend: universalLegendItems,
         };
@@ -626,7 +626,7 @@ export default function App() {
           </div>
 
           {/* Kontrol Ukuran Array N di luar */}
-          <label className={chipInputClass} title="Jumlah kartu (n)">
+          <label className={chipInputClass} title="Jumlah data (n)">
             <span>n:</span>
             <select
               value={searchSize}

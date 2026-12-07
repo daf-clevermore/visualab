@@ -84,11 +84,11 @@ export function parseTeacherCodeOverrides(moduleId, codeText) {
       syncedLabels.push('Ascending');
     }
   } else if (moduleId === 'searching') {
-    const parsedArr = parseNumberArrayFromBraces(codeText, '\\bkartu\\b');
+    const parsedArr = parseNumberArrayFromBraces(codeText, '\\b(?:data|kartu|arr)\\b');
     if (parsedArr && parsedArr.length >= 3 && parsedArr.length <= 12) {
       updates.searchValues = parsedArr;
       updates.searchSize = parsedArr.length;
-      syncedLabels.push(`kartu[${parsedArr.length}]`);
+      syncedLabels.push(`data[${parsedArr.length}]`);
     }
     const parsedTarget = parseSingleNumber(codeText, /\btarget\s*=\s*(-?\d+)/);
     if (parsedTarget !== null) {

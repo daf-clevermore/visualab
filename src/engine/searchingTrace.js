@@ -33,10 +33,10 @@ function makeCards(values, statusMap = {}) {
 export function generateLinearSearchTrace(values, target) {
   const arrText = values.join(', ');
   const codeLines = [
-    `int kartu[] = {${arrText}};`,
+    `int data[] = {${arrText}};`,
     `int n = ${values.length}, target = ${target};`,
     'for (int i = 0; i < n; i++) {',
-    '  if (kartu[i] == target) {',
+    '  if (data[i] == target) {',
     '    return i; // Ketemu!',
     '  }',
     '}',
@@ -68,7 +68,7 @@ export function generateLinearSearchTrace(values, target) {
       done: false,
     },
     variables: { target, i: '-', status: 'Mulai mencari' },
-    explanation: `Linear Search akan membuka dan memeriksa kartu satu per satu mulai dari index 0 untuk mencari target = ${target}.`,
+    explanation: `Linear Search akan memeriksa data satu per satu mulai dari index 0 untuk mencari target = ${target}.`,
     stats: { stepsChecked },
   });
 
@@ -87,8 +87,8 @@ export function generateLinearSearchTrace(values, target) {
         foundIndex: null,
         done: false,
       },
-      variables: { target, i, isiKartu: currentVal },
-      explanation: `Cek kartu[${i}]: angkanya ${currentVal}. Apakah ${currentVal} == ${target}?`,
+      variables: { target, i, isiData: currentVal },
+      explanation: `Cek data[${i}]: nilainya ${currentVal}. Apakah ${currentVal} == ${target}?`,
       stats: { stepsChecked },
     });
 
@@ -105,7 +105,7 @@ export function generateLinearSearchTrace(values, target) {
           done: true,
         },
         variables: { target, i, hasilIndex: i },
-        explanation: `KETEMU! Angka ${target} ada di kartu[${i}]. Total kartu yang dicek: ${stepsChecked} kartu.`,
+        explanation: `KETEMU! Angka ${target} ada di data[${i}]. Total data yang dicek: ${stepsChecked} data.`,
         stats: { stepsChecked },
       });
 
@@ -128,8 +128,8 @@ export function generateLinearSearchTrace(values, target) {
         foundIndex: null,
         done: false,
       },
-      variables: { target, i, isiKartu: currentVal },
-      explanation: `Bukan! ${currentVal} != ${target}. Kita coret kartu ini lalu lanjut ke index berikutnya.`,
+      variables: { target, i, isiData: currentVal },
+      explanation: `Bukan! ${currentVal} != ${target}. Kita coret data ini lalu lanjut ke index berikutnya.`,
       stats: { stepsChecked },
     });
   }
@@ -146,7 +146,7 @@ export function generateLinearSearchTrace(values, target) {
       done: true,
     },
     variables: { target, hasilIndex: -1 },
-    explanation: `Semua ${stepsChecked} kartu sudah diperiksa dari kiri sampai kanan, tapi angka ${target} tidak ditemukan (return -1).`,
+    explanation: `Semua ${stepsChecked} data sudah diperiksa dari kiri sampai kanan, tapi angka ${target} tidak ditemukan (return -1).`,
     stats: { stepsChecked },
   });
 
@@ -161,12 +161,12 @@ export function generateBinarySearchTrace(values, target) {
   const sortedValues = [...values].sort((a, b) => a - b);
   const arrText = sortedValues.join(', ');
   const codeLines = [
-    `int kartu[] = {${arrText}};`,
+    `int data[] = {${arrText}};`,
     `int low = 0, high = ${sortedValues.length - 1}, target = ${target};`,
     'while (low <= high) {',
     '  int mid = (low + high) / 2;',
-    '  if (kartu[mid] == target) return mid;',
-    '  if (kartu[mid] < target) {',
+    '  if (data[mid] == target) return mid;',
+    '  if (data[mid] < target) {',
     '    low = mid + 1;  // Buang separuh kiri',
     '  } else {',
     '    high = mid - 1; // Buang separuh kanan',
@@ -221,7 +221,7 @@ export function generateBinarySearchTrace(values, target) {
         foundIndex: null,
         done: false,
       },
-      variables: { target, low, mid, high, kartuTengah: midVal },
+      variables: { target, low, mid, high, dataTengah: midVal },
       explanation: `Tebak langsung di TENGAH: mid = (${low} + ${high}) / 2 = ${mid}, isinya ${midVal}. Bandingkan dengan target ${target}.`,
       stats: { stepsChecked },
     });
@@ -239,7 +239,7 @@ export function generateBinarySearchTrace(values, target) {
           done: true,
         },
         variables: { target, low, mid, high, hasilIndex: mid },
-        explanation: `KETEMU! kartu[${mid}] bernilai ${midVal}, persis sama dengan target ${target}! Hanya butuh ${stepsChecked} kali tebakan!`,
+        explanation: `KETEMU! data[${mid}] bernilai ${midVal}, persis sama dengan target ${target}! Hanya butuh ${stepsChecked} kali pengecekan!`,
         stats: { stepsChecked },
       });
 
@@ -301,7 +301,7 @@ export function generateBinarySearchTrace(values, target) {
       done: true,
     },
     variables: { target, low, high, hasilIndex: -1 },
-    explanation: `Batas KIRI (${low}) melewati KANAN (${high}), artinya tidak ada kartu tersisa. Angka ${target} tidak ditemukan (return -1).`,
+    explanation: `Batas KIRI (${low}) melewati KANAN (${high}), artinya tidak ada data tersisa. Angka ${target} tidak ditemukan (return -1).`,
     stats: { stepsChecked },
   });
 

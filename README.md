@@ -30,7 +30,7 @@
 | 2 | **Looping** (`for`, `while`, `do-while`) | Lintasan Lari Berputar & Gerbang Tiket | Bandingkan `for`, `while`, dan `do-while` (termasuk batas `N = 0`) |
 | 3 | **Array** | Deretan Loker Bernomor Mulai dari `0` | Baca data, ubah isi loker, dan sisipkan data di tengah sambil melihat loker lain bergeser |
 | 4 | **Sorting** | Mengurutkan Tinggi Balok | Pilih Bubble, Selection, atau Insertion Sort; mode Asc/Desc; atur jumlah balok & acak data |
-| 5 | **Searching** | Tebak Angka di Deretan Kartu | Bandingkan pencarian satu-satu (Linear) dengan belah dua (Binary Search) |
+| 5 | **Searching** | Pencarian pada Deretan Data | Bandingkan pencarian satu-satu (Linear) dengan belah dua (Binary Search) |
 | 6 | **Function** | Tumpukan Kartu Tugas | Lihat cara fungsi baru menumpuk di atas `main()`, ruang variabel lokalnya, dan pengiriman nilai `return` |
 
 ## Pintasan Keyboard untuk Mentor
